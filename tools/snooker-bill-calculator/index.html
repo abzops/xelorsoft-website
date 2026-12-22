@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Snooker, Pool and PS5 Bill Calculator | Xelorsoft</title>
+<meta name="description" content="Free bill calculator for snooker, pool and PS5 centres. Enter the start and end time, hourly rate and snacks to get the total and each player&#x27;s share.">
+<meta name="theme-color" content="#171719">
+<link rel="canonical" href="https://xelorsoft.com/tools/snooker-bill-calculator/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Xelorsoft"><meta property="og:url" content="https://xelorsoft.com/tools/snooker-bill-calculator/"><meta property="og:title" content="Snooker, Pool and PS5 Bill Calculator | Xelorsoft"><meta property="og:description" content="Free bill calculator for snooker, pool and PS5 centres. Enter the start and end time, hourly rate and snacks to get the total and each player&#x27;s share."><meta property="og:image" content="https://xelorsoft.com/share.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/page.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Snooker, pool and PS5 bill calculator","url":"https://xelorsoft.com/tools/snooker-bill-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Any web browser","description":"Free bill calculator for snooker, pool and PS5 centres. Enter the start and end time, hourly rate and snacks to get the total and each player's share.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://xelorsoft.com/#organization"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate a snooker table bill?","acceptedAnswer":{"@type":"Answer","text":"Take the minutes played, round them by your house rule, divide by 60 and multiply by the hourly rate. 1 hour 20 minutes at ₹200 an hour, charged in 15-minute blocks, is 90 minutes, so ₹300."}},{"@type":"Question","name":"Should I charge per minute or in blocks?","acceptedAnswer":{"@type":"Answer","text":"Per minute is easiest to defend at the counter. Blocks of 15 or 30 minutes earn a little more and suit busy hours. Pick one rule and put it on the wall."}},{"@type":"Question","name":"What if the game runs past midnight?","acceptedAnswer":{"@type":"Answer","text":"If the end time is earlier than the start time, the calculator treats it as the next day."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Xelorsoft","item":"https://xelorsoft.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://xelorsoft.com/tools/"},{"@type":"ListItem","position":3,"name":"Bill calculator","item":"https://xelorsoft.com/tools/snooker-bill-calculator/"}]}</script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="Xelorsoft home"><img src="/assets/logo-white.svg" alt="xelorsoft." width="138" height="48"></a><nav class="links" aria-label="Main"><a href="/gym-management-software/">Gym app</a><a href="/salon-software/">Salon app</a><a href="/game-centre-software/">Gaming centre app</a><a href="/whatsapp-crm/">WhatsApp CRM</a><a href="/tools/" aria-current="page">Free tools</a><a href="/blog/">Blog</a></nav></div></header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Xelorsoft</a> / <a href="/tools/">Free tools</a></nav></div>
+<article class="wrap prod">
+<h1>Snooker, pool and PS5 bill calculator</h1>
+<p class="lead">Enter when the game started and ended. You get the table charge, the snacks and each player's share.</p>
+<form class="tool" onsubmit="return false">
+<label>Started<input id="st" type="time" value="18:10"></label>
+<label>Ended<input id="en" type="time" value="19:30"></label>
+<label>Rate per hour in ₹<input id="rt" type="number" inputmode="decimal" min="0" value="200"></label>
+<label>Charge by<select id="bl"><option value="1">Exact minute</option><option value="15" selected>15-minute blocks</option><option value="30">30-minute blocks</option><option value="60">Full hours</option></select></label>
+<label>Extra controllers or players in ₹ per hour<input id="ex" type="number" inputmode="decimal" min="0" value="0"></label>
+<label>Break to take off, in minutes<input id="br" type="number" inputmode="numeric" min="0" value="0"></label>
+<label>Snacks and drinks in ₹<input id="sn" type="number" inputmode="decimal" min="0" value="80"></label>
+<label>Players sharing the bill<input id="pl" type="number" inputmode="numeric" min="1" value="2"></label>
+<dl class="out" aria-live="polite"><div><dt>Time played</dt><dd id="tp"></dd></div><div><dt>Time charged</dt><dd id="tc"></dd></div><div><dt>Table or console</dt><dd id="tb"></dd></div><div><dt>Snacks</dt><dd id="so"></dd></div><div class="sum"><dt>Total</dt><dd id="to"></dd></div><div><dt>Each player</dt><dd id="ea"></dd></div></dl>
+</form>
+<h2>Which rounding rule to use</h2>
+<p>Take 80 minutes at ₹200 an hour. By the minute it costs ₹266.67, in 15-minute blocks ₹300, and in full hours ₹400. Regulars notice the difference, so write the rule next to the rates. Our guide to <a href="/blog/snooker-ps5-centre-billing/">billing by the hour</a> covers pauses, table changes and waiting lists.</p>
+<h2>Questions</h2>
+<details><summary>How do I calculate a snooker table bill?</summary><p>Take the minutes played, round them by your house rule, divide by 60 and multiply by the hourly rate. 1 hour 20 minutes at ₹200 an hour, charged in 15-minute blocks, is 90 minutes, so ₹300.</p></details>
+<details><summary>Should I charge per minute or in blocks?</summary><p>Per minute is easiest to defend at the counter. Blocks of 15 or 30 minutes earn a little more and suit busy hours. Pick one rule and put it on the wall.</p></details>
+<details><summary>What if the game runs past midnight?</summary><p>If the end time is earlier than the start time, the calculator treats it as the next day.</p></details>
+<aside class="post-cta"><p><b>XS Arena</b> runs this calculation live for every table, console and track.</p><a class="btn" href="/game-centre-software/">See XS Arena →</a></aside>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Xelorsoft</span><nav aria-label="Footer"><a href="/">Home</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:info@xelorsoft.com">info@xelorsoft.com</a></nav></div></footer>
+<script>const $=i=>document.getElementById(i),inr=n=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}),num=i=>Math.max(0,parseFloat($(i).value)||0);
+const hm=m=>{const h=Math.floor(m/60),x=m%60;return (h?h+' h ':'')+(x||!h?x+' min':'')};
+function go(){const t=v=>{const a=v.split(':');return a.length<2?NaN:+a[0]*60+ +a[1]};let m=t($('en').value)-t($('st').value);if(isNaN(m))m=0;if(m<0)m+=1440;
+m=Math.max(0,Math.round(m-num('br')));const b=+$('bl').value,c=Math.ceil(m/b)*b,tb=c/60*(num('rt')+num('ex')),s=num('sn'),n=Math.max(1,Math.floor(num('pl')));
+$('tp').textContent=hm(m);$('tc').textContent=hm(c);$('tb').textContent=inr(tb);$('so').textContent=inr(s);$('to').textContent=inr(tb+s);$('ea').textContent=inr((tb+s)/n)}
+document.querySelector('.tool').addEventListener('input',go);go();</script>
+</body>
+</html>

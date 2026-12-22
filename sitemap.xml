@@ -1,16 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://xelorsoft.com/</loc><lastmod>2026-11-21</lastmod><priority>1.0</priority></url>
-  <url><loc>https://xelorsoft.com/gym-management-software/</loc><lastmod>2026-11-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://xelorsoft.com/salon-software/</loc><lastmod>2026-11-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://xelorsoft.com/whatsapp-crm/</loc><lastmod>2026-11-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://xelorsoft.com/game-centre-software/</loc><lastmod>2026-11-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://xelorsoft.com/blog/</loc><lastmod>2026-11-21</lastmod><priority>0.7</priority></url>
-  <url><loc>https://xelorsoft.com/blog/choosing-gym-software/</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://xelorsoft.com/blog/gym-fee-reminders-whatsapp/</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://xelorsoft.com/blog/salon-gst-guide/</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://xelorsoft.com/blog/whatsapp-business-app-vs-api/</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://xelorsoft.com/blog/snooker-ps5-centre-billing/</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://xelorsoft.com/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority></url>
+  <url><loc>https://xelorsoft.com/gym-management-software/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://xelorsoft.com/salon-software/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://xelorsoft.com/whatsapp-crm/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://xelorsoft.com/game-centre-software/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://xelorsoft.com/blog/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://xelorsoft.com/blog/choosing-gym-software/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://xelorsoft.com/blog/gym-fee-reminders-whatsapp/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://xelorsoft.com/blog/salon-gst-guide/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://xelorsoft.com/blog/whatsapp-business-app-vs-api/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://xelorsoft.com/blog/snooker-ps5-centre-billing/</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
   <url><loc>https://xelorsoft.com/privacy</loc><lastmod>2026-11-17</lastmod><priority>0.3</priority></url>
   <url><loc>https://xelorsoft.com/terms</loc><lastmod>2026-11-17</lastmod><priority>0.3</priority></url>
+  <url>
+    <loc>https://xelorsoft.com/tools/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xelorsoft.com/tools/gst-calculator/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xelorsoft.com/tools/snooker-bill-calculator/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xelorsoft.com/tools/gym-fee-reminder/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xelorsoft.com/blog/gst-on-gym-membership/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://xelorsoft.com/blog/choosing-gaming-centre-app/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

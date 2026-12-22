@@ -1,13 +1,13 @@
 # Xelorsoft
 
-> Xelorsoft is a software company. It builds custom software, AI tools and business websites for growing businesses, and makes its own SaaS products: XS Gym, XS Salon, XS Connect and XS Arena. All copy and support are in English; the products also speak Malayalam.
+> Xelorsoft is a software company founded in 2026 (not related to Zelarsoft). It builds custom software, AI tools and business websites for growing businesses, and makes its own SaaS products: XS Gym, XS Salon, XS Connect and XS Arena. All copy and support are in English; the products also speak Malayalam.
 
 ## Products
 
-- [XS Gym](https://xelorsoft.com/gym-management-software/): gym management software for members, memberships, payments, expenses, enquiries, WhatsApp reminders and an English/Malayalam voice assistant.
+- [XS Gym](https://xelorsoft.com/gym-management-software/): gym management software for members, memberships, payments, expenses, enquiries, WhatsApp reminders and an English/Malayalam voice assistant. 30 days free, then ₹499 a month or ₹4,990 a year.
 - [XS Salon](https://xelorsoft.com/salon-software/): salon software with a stylist calendar, GST billing, clients, services, inventory, reports and an online booking link.
 - [XS Connect](https://xelorsoft.com/whatsapp-crm/): one inbox for WhatsApp, Instagram and Facebook messages, with AI replies in English or Malayalam, leads and orders.
-- [XS Arena](https://xelorsoft.com/game-centre-software/): software for snooker parlours, PS5 lounges and RC tracks: live floor, session timers, billing and expenses.
+- [XS Arena](https://xelorsoft.com/game-centre-software/): software for snooker parlours, PS5 lounges and RC tracks: live floor, session timers, billing, booking page and expenses. 14 days free.
 
 ## Services
 
@@ -15,8 +15,16 @@
 - [AI and automation](https://xelorsoft.com/#ai): assistants that handle repeat work such as replies, reminders and data entry.
 - [Websites](https://xelorsoft.com/#web): fast business websites with contact forms, email and search listing set up.
 
+## Free tools
+
+- [GST calculator for salons and gyms](https://xelorsoft.com/tools/gst-calculator/): Add 5% or 18% GST to a price, or take it out of one, with the CGST and SGST split.
+- [Snooker, pool and PS5 bill calculator](https://xelorsoft.com/tools/snooker-bill-calculator/): Turn a start time, end time and hourly rate into a bill, with snacks and each player's share.
+- [Gym fee reminder message maker](https://xelorsoft.com/tools/gym-fee-reminder/): Write a polite fee reminder and open it in WhatsApp.
+
 ## Guides
 
+- [GST on gym membership: what owners need to charge](https://xelorsoft.com/blog/gst-on-gym-membership/)
+- [Nine things to check before you pick a gaming centre app](https://xelorsoft.com/blog/choosing-gaming-centre-app/)
 - [What to check before you buy gym software](https://xelorsoft.com/blog/choosing-gym-software/)
 - [How to send gym fee reminders on WhatsApp](https://xelorsoft.com/blog/gym-fee-reminders-whatsapp/)
 - [Does your salon need GST? A plain guide for salon owners](https://xelorsoft.com/blog/salon-gst-guide/)
