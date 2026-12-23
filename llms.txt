@@ -6,7 +6,7 @@
 
 - [XS Gym](https://xelorsoft.com/gym-management-software/): gym management software for members, memberships, payments, expenses, enquiries, WhatsApp reminders and an English/Malayalam voice assistant. 30 days free, then ₹499 a month or ₹4,990 a year.
 - [XS Salon](https://xelorsoft.com/salon-software/): salon software with a stylist calendar, GST billing, clients, services, inventory, reports and an online booking link.
-- [XS Connect](https://xelorsoft.com/whatsapp-crm/): one inbox for WhatsApp, Instagram and Facebook messages, with AI replies in English or Malayalam, leads and orders.
+- [XS Connect](https://xelorsoft.com/whatsapp-crm/): one inbox for WhatsApp, Instagram and Facebook messages, with AI replies in English or Malayalam, leads and orders. Coming later; not open for sign-up yet.
 - [XS Arena](https://xelorsoft.com/game-centre-software/): software for snooker parlours, PS5 lounges and RC tracks: live floor, session timers, billing, booking page and expenses. 14 days free.
 
 ## Services
