@@ -113,6 +113,9 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
 @media (max-width:760px){.plans{grid-template-columns:minmax(0,1fr)}}
 
 /* Free tools (/tools/) */
+/* Keep the + beside long questions */
+.prod summary{position:relative;padding-right:32px}
+.prod summary::after{position:absolute;right:0;top:50%;transform:translateY(-50%);float:none;margin:0}
 .tool{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;padding:clamp(18px,3vw,30px);border:1px solid var(--line-light);border-radius:18px;background:#fff}
 .tool label,.tool legend{font-size:14px;font-weight:600;color:var(--carbon)}
 .tool input:not([type=radio]),.tool select,.tool textarea{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 14px;border:1px solid #1717194d;border-radius:10px;background:#fff;color:var(--carbon);font:500 16px/1.5 Manrope,system-ui,sans-serif}
