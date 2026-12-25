@@ -17,6 +17,7 @@
 
 ## Free tools
 
+- [Salon bill format to print](https://xelorsoft.com/salon-bill-format/): blank salon bill, two on an A4 sheet, with or without GST.
 - [GST calculator for salons and gyms](https://xelorsoft.com/tools/gst-calculator/): Add 5% or 18% GST to a price, or take it out of one, with the CGST and SGST split.
 - [Snooker, pool and PS5 bill calculator](https://xelorsoft.com/tools/snooker-bill-calculator/): Turn a start time, end time and hourly rate into a bill, with snacks and each player's share.
 - [Gym fee reminder message maker](https://xelorsoft.com/tools/gym-fee-reminder/): Write a polite fee reminder and open it in WhatsApp.
