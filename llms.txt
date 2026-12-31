@@ -7,7 +7,7 @@
 - [XS Gym](https://xelorsoft.com/gym-management-software/): gym management software for members, memberships, payments, expenses, enquiries, WhatsApp reminders and an English/Malayalam voice assistant. 14 days free, then Starter ₹499, Growth ₹999 or Pro ₹1,999 a month (yearly: 2 months free). XS AI, analytics and enquiries are in Growth and Pro.
 - [XS Salon](https://xelorsoft.com/salon-software/): salon software with a stylist calendar, GST billing, clients, services, inventory, reports and an online booking link.
 - [XS Connect](https://xelorsoft.com/whatsapp-crm/): one inbox for WhatsApp, Instagram and Facebook messages, with AI replies in English or Malayalam, leads and orders. Coming later; not open for sign-up yet.
-- [XS Arena](https://xelorsoft.com/game-centre-software/): software for snooker parlours, PS5 lounges and RC tracks: live floor, session timers, billing, booking page and expenses. 14 days free.
+- [XS Arena](https://xelorsoft.com/game-centre-software/): software for snooker parlours, PS5 lounges and RC tracks: live floor, session timers, billing, booking page and expenses. 30 days free.
 
 ## Services
 
@@ -23,6 +23,8 @@
 
 ## Guides
 
+- [Salon billing software: price, bill format and GST](https://xelorsoft.com/salon-billing-software/)
+- [Snooker billing software with a table timer](https://xelorsoft.com/snooker-billing-software/)
 - [GST on gym membership: what owners need to charge](https://xelorsoft.com/blog/gst-on-gym-membership/)
 - [Nine things to check before you pick a gaming centre app](https://xelorsoft.com/blog/choosing-gaming-centre-app/)
 - [What to check before you buy gym software](https://xelorsoft.com/blog/choosing-gym-software/)
